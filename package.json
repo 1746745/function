@@ -1,0 +1,24 @@
+{
+  "name": "floormap-azure-functions",
+  "version": "1.0.0",
+  "description": "Azure Functions for Floor Map and Equipment Management",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "prestart": "npm run build",
+    "start": "func start",
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {
+    "@azure/cosmos": "^4.0.0",
+    "@azure/functions": "^4.0.0",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "@types/uuid": "^10.0.0",
+    "azure-functions-core-tools": "^4.0.5611",
+    "typescript": "^5.0.0"
+  }
+}
